@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LivePulse — Real-Time Live Polling with Zero Refresh</title>
+    <meta
+      name="description"
+      content="Create a poll in seconds, share a link or QR code, and watch audience votes stream live across every screen with zero page refreshes. Powered by Go, Redis Pub/Sub, and MongoDB."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://livepulse.vercel.app/" />
+
+    <!-- Open Graph / Social Share Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LivePulse" />
+    <meta property="og:title" content="LivePulse — Real-Time Live Polling" />
+    <meta
+      property="og:description"
+      content="Create polls, share a link or QR code, and watch live votes update instantaneously with zero refreshes."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LivePulse — Real-Time Live Polling" />
+    <meta
+      name="twitter:description"
+      content="Create polls, share a link or QR code, and watch live votes update instantaneously with zero refreshes."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <!-- JSON-LD Schema Markup -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "LivePulse",
+        "description": "Real-time live polling application powered by React, Go (Gin), MongoDB, and Redis Pub/Sub.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

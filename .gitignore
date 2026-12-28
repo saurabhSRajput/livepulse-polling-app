@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/dist/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Binaries / build outputs
+backend/server
+backend/tmp/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
