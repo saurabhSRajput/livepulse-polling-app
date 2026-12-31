@@ -2,6 +2,13 @@
 
 **LivePulse** is a full-stack, real-time polling platform built for the **HCL GUVI Full-Stack Developer Internship** task. Create a poll, share a link or QR code, and watch votes stream in live across every connected device with **zero page refreshes**.
 
+## Live Deployment
+
+- **Live App (Vercel):** https://livepulse-polling-app.vercel.app
+- **Backend API Health (Render):** https://livepulse-polling-app.onrender.com/api/health
+- **Database:** MongoDB Atlas (`ap-south-1`)
+- **Realtime:** Upstash Redis (TLS `rediss://` + Pub/Sub + WebSockets)
+
 ---
 
 ## Tech Stack
